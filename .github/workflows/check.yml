@@ -1,0 +1,15 @@
+name: Source checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m py_compile build.py
+      - run: python3 -m json.tool client.json > /dev/null
+      - run: python3 -m json.tool dependencies.json > /dev/null
+      - run: node --input-type=module --check < services/team/index.js
+      - run: node --input-type=module --check < services/looks/index.js
+# Full build intentionally not configured: private binary input and rights unresolved.

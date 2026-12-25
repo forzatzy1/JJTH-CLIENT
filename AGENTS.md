@@ -1,0 +1,2 @@
+# Agent guidance
+Use Python build.py with JDK 21+ and Python 3.10+. Local authorized Tempest.jar is required; never download it from an unverified source or commit it. Run python build.py --test after code changes, and test Minecraft manually. Do not change gameplay behavior, live services, licensing or release visibility without maintainer approval. Do not contact live redemption endpoints in tests. Never expose secrets. Document unverified changes and preserve third-party notices.

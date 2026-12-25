@@ -1,0 +1,2 @@
+# Worker configuration
+Team Rewards requires a private environment secret TEAM_CODE_HASHES containing a JSON array of lowercase SHA-256 hex strings. Use your original private deployment configuration or rotate the codes; never commit the values. For local tests use synthetic values only. Preserve existing DB bindings and schemas. Looks and Team use separate databases. No deployment was performed. Review authentication, rate limits and retention before production.
